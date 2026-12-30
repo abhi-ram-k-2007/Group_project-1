@@ -5,6 +5,9 @@ print("================================")
 
 team_name = input("Enter team name: ")
 
+team_leader=input("Enter team leader name:")
+print("KALANGI ABHI RAM IS TEAM LEADER")
+
 members = []
 
 n = int(input("Enter number of team members: "))
